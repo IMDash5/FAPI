@@ -1,0 +1,47 @@
+# Byte-compiled / Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Poetry
+.venv/
+poetry.lock
+
+# Distribution
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Environment
+.env
+.env.*
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# MyPy
+.mypy_cache/
+
+# OS
+Thumbs.db
